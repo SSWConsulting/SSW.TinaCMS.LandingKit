@@ -185,13 +185,13 @@ export const cardCarouselBlock = ({
         fields: buttonFieldSchema(icons) as TinaField[],
       },
       categoryGroupField as TinaField,
+      // @ts-ignore
       {
         name: "cardStyle",
         type: "string",
         label: "Card Style",
         options: ["Glass", "Transparent"],
         ui: {
-          // @ts-ignore
           component: ColorPickerInput(cardColors),
         },
       },
@@ -225,12 +225,12 @@ export const cardCarouselBlock = ({
             description: "The heading for the card.",
           },
 
+          // @ts-ignore
           {
             type: "string",
             label: "Icon",
             name: "icon",
             ui: {
-              // @ts-ignore
               component: IconPickerInput(icons),
             },
           },
@@ -303,12 +303,12 @@ export const cardCarouselBlock = ({
                 name: "buttonLink",
                 description: "Link to the page the button will navigate to.",
               },
+              // @ts-ignore
               {
                 type: "string",
                 label: "Icon",
                 name: "icon",
                 ui: {
-                  // @ts-ignore
                   component: IconPickerInput(icons),
                 },
               },
