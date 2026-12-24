@@ -14,10 +14,10 @@ export async function generateStaticParams() {
 export default async function PostPage({
   params,
 }: {
-  params: { filename: string[] };
+  params: Promise<{ filename: string[] }>;
 }) {
 
-  let filename = params.filename;
+  let { filename } = await params;
   if (!filename) {
     filename = ["HelloWorld"];
   }
